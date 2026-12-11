@@ -1,0 +1,32 @@
+# Ambientes virtuais
+**/venv
+
+
+# Cache
+**/__pycache__
+
+
+# Dados
+data/merged/*
+!data/merged/.gitkeep
+
+data/original/*
+!data/original/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+
+# Modelos
+models/*
+!models/.gitkeep
+
+
+# Imagens
+relatories/images/*
+!relatories/images/.gitkeep
+
+
+# Logs
+relatories/logs/*
+!relatories/logs/.gitkeep
